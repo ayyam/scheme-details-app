@@ -1,0 +1,126 @@
+{
+  "success": "1",
+  "result": [
+    {
+      "mf_schemes": [
+        {
+          "scheme_id": 955,
+          "scheme_name": "ICICI Prudential Retirement Fund - Pure Equity Plan - Growth",
+          "scheme_code": "IC3287-GR",
+          "isin": "INF109KC1TQ6",
+          "min_lumpsum_amount": 5000,
+          "benchmark_index_name": "NIFTY 500 TRI",
+          "category_id": 1,
+          "category_name": "Equity",
+          "sub_category_id": 23,
+          "sub_category_name": "Flexi Cap",
+          "amc_name": "ICICI Prudential Asset Management Company Limited",
+          "amc_code": "ICICIPrudentialMutualFund_MF",
+          "amc_color_codes": "#F5B999",
+          "amc_id": 22,
+          "aum_value": "1642.46Cr",
+          "nav_date": "2026-02-06T00:00:00.000Z",
+          "nav_value": 34,
+          "nav_change_percentage": "",
+          "min_investment": 5000,
+          "one_year_return": 16.56,
+          "weekly": 2.16,
+          "monthly": -1.31,
+          "three_month": 0.65,
+          "six_month": 6.22,
+          "three_year_return": 25.84,
+          "five_year_return": 21.44,
+          "description": "",
+          "amc_image_icons": "https://bajajcapital.s3.ap-south-1.amazonaws.com/mutual_fund/amc/icici_prudential_mutual_fund.png",
+          "lock_in_period": "1825",
+          "exit_load": "",
+          "rta": "CAMS",
+          "listing_date": "2019-02-27",
+          "plan_type": "Growth",
+          "min_sip_amount": 100,
+          "fund_rating": "5",
+          "colour_name": "Very High",
+          "scheme_sip_freequency": "DAILY",
+          "riskometer_value": "Very High",
+          "scheme_objective": "The scheme seeks to generate long-term capital appreciation and income generation to investors from a portfolio that is predominantly invested in equity and equity related securities.",
+          "minimum_amount": 100,
+          "scheme_type_ai": "retirement",
+          "scheme_description_ai": "Pure equity retirement plan targeting long-term capital appreciation.",
+          "expense_ratio": 2.13,
+          "analytics_data": {
+            "beta": "1.08",
+            "alpha": "6.28",
+            "sharpe_ratio": "1.17",
+            "sortino_ratio": "1.71",
+            "standard_deviation": "14.51",
+            "Drawdown_1Y": "23.35",
+            "Drawdown_3Y": "52.60"
+          },
+          "sip_returns": [
+            { "month": "3M", "percentage": "8.38" },
+            { "month": "6M", "percentage": "9.70" },
+            { "month": "1Y", "percentage": "17.26" },
+            { "month": "3Y", "percentage": "19.34" },
+            { "month": "MAX", "percentage": "22.05" }
+          ],
+          "lumpsum_return": [
+            { "month": "3M", "percentage": 0.65 },
+            { "month": "6M", "percentage": 6.22 },
+            { "month": "1Y", "percentage": 16.56 },
+            { "month": "3Y", "percentage": 25.84 },
+            { "month": "MAX", "percentage": 19.26 }
+          ],
+          "holding_asset_allocation": [
+            { "asset_name": "Equity", "asset_percentage": 92.95 },
+            { "asset_name": "Cash", "asset_percentage": 7.05 }
+          ],
+          "fund_managers": [
+            { "person_name": "Sanket Gaidhani", "date_from": "2025-08-29" },
+            { "person_name": "Darshil Dedhia", "date_from": "2024-01-22" },
+            { "person_name": "Rohit Lakhotia", "date_from": "2024-01-22" }
+          ],
+          "scheme_duration": [
+            { "duration": "1M", "NAV": -1.31 },
+            { "duration": "3M", "NAV": 0.65 },
+            { "duration": "6M", "NAV": 6.22 },
+            { "duration": "1Y", "NAV": 16.56 },
+            { "duration": "3Y", "NAV": 25.84 },
+            { "duration": "5Y", "NAV": 21.44 },
+            { "duration": "MAX", "NAV": 21.44 }
+          ],
+          "nav_json": [
+            { "date": "2019-03-01", "value": 10.5 },
+            { "date": "2019-06-01", "value": 11.2 },
+            { "date": "2019-09-01", "value": 10.8 },
+            { "date": "2019-12-01", "value": 12.1 },
+            { "date": "2020-03-01", "value": 9.8 },
+            { "date": "2020-06-01", "value": 11.5 },
+            { "date": "2020-09-01", "value": 13.2 },
+            { "date": "2020-12-01", "value": 15.1 },
+            { "date": "2021-03-01", "value": 16.3 },
+            { "date": "2021-06-01", "value": 17.8 },
+            { "date": "2021-09-01", "value": 19.2 },
+            { "date": "2021-12-01", "value": 20.5 },
+            { "date": "2022-03-01", "value": 18.9 },
+            { "date": "2022-06-01", "value": 17.2 },
+            { "date": "2022-09-01", "value": 18.5 },
+            { "date": "2022-12-01", "value": 19.8 },
+            { "date": "2023-03-01", "value": 21.2 },
+            { "date": "2023-06-01", "value": 23.5 },
+            { "date": "2023-09-01", "value": 25.1 },
+            { "date": "2023-12-01", "value": 27.8 },
+            { "date": "2024-03-01", "value": 29.2 },
+            { "date": "2024-06-01", "value": 30.5 },
+            { "date": "2024-09-01", "value": 32.1 },
+            { "date": "2024-12-01", "value": 33.5 },
+            { "date": "2025-03-01", "value": 34.8 },
+            { "date": "2025-06-01", "value": 35.2 },
+            { "date": "2025-09-01", "value": 34.5 },
+            { "date": "2025-12-01", "value": 33.8 },
+            { "date": "2026-02-06", "value": 34.0 }
+          ]
+        }
+      ]
+    }
+  ]
+}

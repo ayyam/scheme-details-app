@@ -1,0 +1,84 @@
+{
+  "schemeDetails": {
+    "title": "Scheme Details",
+    "nav": "NAV",
+    "navValue": "₹{{value}}",
+    "asOn": "as on {{date}}",
+    "minInvestment": "Min Investment",
+    "minInvestmentValue": "₹{{value}}",
+    "investNow": "Invest Now",
+    "addToCart": "Add to Cart",
+    "navGraph": {
+      "title": "NAV Performance",
+      "description": "Historical NAV performance of the fund over time",
+      "yAxis": "NAV Value (₹)",
+      "xAxis": "Timeline"
+    },
+    "analytics": {
+      "title": "Analytics",
+      "description": "Higher alpha & lower beta indicate better risk-adjusted returns",
+      "beta": "Beta",
+      "alpha": "Alpha",
+      "sharpeRatio": "Sharpe Ratio",
+      "sortinoRatio": "Sortino Ratio",
+      "standardDeviation": "Standard Deviation",
+      "drawdown1Y": "Drawdown (1Y)",
+      "drawdown3Y": "Drawdown (3Y)"
+    },
+    "aboutFund": {
+      "title": "About Fund",
+      "objective": "Investment Objective",
+      "aum": "AUM",
+      "expenseRatio": "Expense Ratio",
+      "benchmarkIndex": "Benchmark Index",
+      "category": "Category",
+      "subCategory": "Sub Category",
+      "fundManager": "Fund Manager",
+      "riskLevel": "Risk Level",
+      "exitLoad": "Exit Load",
+      "lockInPeriod": "Lock-in Period",
+      "listingDate": "Listing Date",
+      "rta": "RTA",
+      "years": "{{count}} Years"
+    },
+    "assetAllocation": {
+      "title": "Asset Allocation",
+      "description": "Distribution of fund investments across different asset classes"
+    },
+    "holdingStrategy": {
+      "title": "Holding Strategy",
+      "marketCap": "Market Cap",
+      "sectors": "Sectors"
+    },
+    "returnAnalysis": {
+      "title": "Return Analysis",
+      "sipReturns": "SIP Returns",
+      "lumpsumReturns": "Lumpsum Returns",
+      "period": "Period",
+      "returns": "Returns"
+    },
+    "returnCalculator": {
+      "title": "Return Calculator",
+      "monthlySip": "Monthly SIP",
+      "oneTime": "One Time",
+      "amount": "Amount",
+      "enterAmount": "Enter amount",
+      "totalInvested": "Total Invested",
+      "estimatedReturns": "Estimated Returns",
+      "totalValue": "Total Value"
+    },
+    "riskometer": {
+      "title": "Riskometer",
+      "veryHigh": "Very High",
+      "high": "High",
+      "moderatelyHigh": "Moderately High",
+      "moderate": "Moderate",
+      "moderatelyLow": "Moderately Low",
+      "low": "Low"
+    },
+    "fundManager": {
+      "title": "Fund Manager",
+      "since": "Since {{date}}"
+    }
+  }
+}
