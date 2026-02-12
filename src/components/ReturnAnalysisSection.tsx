@@ -20,7 +20,7 @@ export const ReturnAnalysisSection: React.FC<ReturnAnalysisSectionProps> = ({
 
   return (
     <View>
-      <View className="flex-row bg-gray-100 rounded-lg p-1 mb-4">
+      <View className="flex-row bg-gray-100 rounded-xl p-1 mb-4">
         <TouchableOpacity
           onPress={() => setActiveTab('sip')}
           className={`flex-1 py-2 rounded-md ${activeTab === 'sip' ? 'bg-white' : ''}`}
@@ -42,14 +42,14 @@ export const ReturnAnalysisSection: React.FC<ReturnAnalysisSectionProps> = ({
         </TouchableOpacity>
       </View>
 
-      <View className="space-y-2">
+      <View className="bg-gray-50 rounded-xl px-3">
         {currentData.map((item, index) => {
           const percentage = typeof item.percentage === 'string' 
             ? parseFloat(item.percentage) 
             : item.percentage;
 
           return (
-            <View key={index} className="flex-row justify-between items-center py-3 border-b border-gray-100">
+            <View key={index} className="flex-row justify-between items-center py-3 border-b border-gray-200">
               <Text className="text-sm text-gray-700">{item.month}</Text>
               <Text className={`text-sm font-semibold ${percentage >= 0 ? 'text-success' : 'text-danger'}`}>
                 {formatPercentage(percentage)}

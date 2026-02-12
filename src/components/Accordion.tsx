@@ -31,20 +31,20 @@ export const Accordion: React.FC<AccordionProps> = ({
   }));
 
   return (
-    <View className="bg-white rounded-xl mb-3 overflow-hidden">
+    <View className="bg-white rounded-2xl mb-4 overflow-hidden shadow-sm">
       <TouchableOpacity
         onPress={toggleExpand}
-        className="flex-row items-center justify-between p-4 border-b border-gray-100"
+        className="flex-row items-center justify-between px-5 py-4 border-b border-gray-100"
         activeOpacity={0.7}
       >
-        <Text className="text-base font-semibold text-gray-800">{title}</Text>
+        <Text className="text-base font-semibold text-gray-900">{title}</Text>
         <Animated.View style={arrowStyle}>
-          <Text className="text-gray-600 text-xl">▼</Text>
+          <Text className="text-gray-500 text-base">▾</Text>
         </Animated.View>
       </TouchableOpacity>
 
       {expanded && (
-        <View className="p-4">
+        <View className="px-5 py-4">
           {children}
         </View>
       )}

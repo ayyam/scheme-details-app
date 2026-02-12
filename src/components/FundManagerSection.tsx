@@ -14,7 +14,7 @@ export const FundManagerSection: React.FC<FundManagerSectionProps> = ({ managers
   return (
     <View className="space-y-4">
       {managers.map((manager, index) => (
-        <View key={index} className="flex-row items-center justify-between py-3 border-b border-gray-100">
+        <View key={index} className="flex-row items-center justify-between py-3 border-b border-gray-200">
           <View className="flex-1">
             <View className="w-12 h-12 rounded-full bg-primary/10 items-center justify-center mb-2">
               <Text className="text-lg font-bold text-primary">

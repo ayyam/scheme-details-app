@@ -21,25 +21,25 @@ export default function SchemeDetailsScreen() {
   return (
     <SafeAreaView className="flex-1 bg-gray-50">
       <ScrollView className="flex-1" showsVerticalScrollIndicator={false}>
-        <View className="bg-white px-4 py-6 border-b border-gray-200">
-          <View className="flex-row items-center mb-4">
+        <View className="bg-white px-5 pt-6 pb-5 border-b border-gray-200">
+          <View className="flex-row items-center mb-5">
             <Image 
               source={{ uri: scheme.amc_image_icons }}
-              className="w-12 h-12 rounded-lg mr-3"
+              className="w-12 h-12 rounded-xl mr-3"
               resizeMode="contain"
             />
             <View className="flex-1">
-              <Text className="text-base font-bold text-gray-900 mb-1">
+              <Text className="text-lg font-semibold text-gray-900 mb-1">
                 {scheme.scheme_name}
               </Text>
-              <Text className="text-xs text-gray-600">{scheme.amc_name}</Text>
+              <Text className="text-sm text-gray-600">{scheme.amc_name}</Text>
             </View>
           </View>
 
-          <View className="flex-row items-end justify-between mb-4">
+          <View className="flex-row items-end justify-between mb-5">
             <View>
-              <Text className="text-sm text-gray-600 mb-1">{t('schemeDetails.nav')}</Text>
-              <Text className="text-3xl font-bold text-gray-900">
+              <Text className="text-sm text-gray-500 mb-1">{t('schemeDetails.nav')}</Text>
+              <Text className="text-3xl font-semibold text-gray-900">
                 {t('schemeDetails.navValue', { value: scheme.nav_value })}
               </Text>
               <Text className="text-xs text-gray-500 mt-1">
@@ -48,7 +48,7 @@ export default function SchemeDetailsScreen() {
             </View>
             
             <View className="items-end">
-              <Text className="text-sm text-gray-600 mb-1">
+              <Text className="text-sm text-gray-500 mb-1">
                 {t('schemeDetails.minInvestment')}
               </Text>
               <Text className="text-lg font-semibold text-gray-900">
@@ -57,22 +57,22 @@ export default function SchemeDetailsScreen() {
             </View>
           </View>
 
-          <View className="flex-row space-x-2">
-            <TouchableOpacity className="flex-1 bg-primary py-3 rounded-lg">
-              <Text className="text-white text-center font-semibold">
+          <View className="flex-row space-x-3">
+            <TouchableOpacity className="flex-1 bg-primary py-3.5 rounded-xl shadow-sm">
+              <Text className="text-white text-center text-base font-semibold">
                 {t('schemeDetails.investNow')}
               </Text>
             </TouchableOpacity>
             
-            <TouchableOpacity className="flex-1 border-2 border-primary py-3 rounded-lg">
-              <Text className="text-primary text-center font-semibold">
+            <TouchableOpacity className="flex-1 border border-primary py-3.5 rounded-xl bg-white">
+              <Text className="text-primary text-center text-base font-semibold">
                 {t('schemeDetails.addToCart')}
               </Text>
             </TouchableOpacity>
           </View>
         </View>
 
-        <View className="px-4 py-4">
+        <View className="px-5 py-5">
           <Accordion title={t('schemeDetails.navGraph.title')}>
             <View className="mb-2">
               <Text className="text-sm text-gray-600">

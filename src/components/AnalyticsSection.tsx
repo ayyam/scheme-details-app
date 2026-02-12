@@ -26,10 +26,10 @@ export const AnalyticsSection: React.FC<AnalyticsSectionProps> = ({ data }) => {
         {t('schemeDetails.analytics.description')}
       </Text>
       
-      <View className="space-y-3">
+      <View className="bg-gray-50 rounded-xl px-3">
         {metrics.map((metric, index) => (
-          <View key={index} className="flex-row justify-between items-center py-2 border-b border-gray-100">
-            <Text className="text-sm text-gray-700">{metric.label}</Text>
+          <View key={index} className="flex-row justify-between items-center py-3 border-b border-gray-200">
+            <Text className="text-sm text-gray-600">{metric.label}</Text>
             <Text className="text-sm font-semibold text-gray-900">{metric.value}</Text>
           </View>
         ))}

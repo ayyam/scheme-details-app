@@ -1,6 +1,5 @@
 import React from 'react';
 import { View, Text } from 'react-native';
-import { Canvas, Rect } from '@shopify/react-native-skia';
 import { useTranslation } from 'react-i18next';
 
 interface RiskometerProps {
@@ -27,29 +26,29 @@ export const Riskometer: React.FC<RiskometerProps> = ({ riskLevel }) => {
   const barWidth = 50;
   const barHeight = 20;
   const spacing = 4;
+  const totalWidth = (barWidth * riskLevels.length) + (spacing * (riskLevels.length - 1));
 
   return (
     <View>
       <View className="items-center mb-4">
-        <Canvas style={{ width: 340, height: 40 }}>
+        <View style={{ width: totalWidth, height: 40 }} className="flex-row items-center">
           {riskLevels.map((level, index) => {
-            const x = index * (barWidth + spacing);
             const isActive = index === currentIndex;
             const opacity = isActive ? 1 : 0.3;
-
             return (
-              <Rect
+              <View
                 key={index}
-                x={x}
-                y={10}
-                width={barWidth}
-                height={barHeight}
-                color={level.color}
-                opacity={opacity}
+                style={{
+                  width: barWidth,
+                  height: barHeight,
+                  backgroundColor: level.color,
+                  opacity,
+                  marginRight: index === riskLevels.length - 1 ? 0 : spacing
+                }}
               />
             );
           })}
-        </Canvas>
+        </View>
       </View>
 
       <View className="flex-row flex-wrap justify-between px-2">

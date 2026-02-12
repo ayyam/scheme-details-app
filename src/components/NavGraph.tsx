@@ -60,7 +60,7 @@ export const NavGraph: React.FC<NavGraphProps> = ({ data, color = '#00A86B' }) =
   }, [data]);
 
   return (
-    <View className="bg-white rounded-xl p-4">
+    <View className="bg-white rounded-2xl p-4">
       <Canvas style={{ width: GRAPH_WIDTH, height: GRAPH_HEIGHT }}>
         <Path path={gradientPath} opacity={0.2}>
           <LinearGradient
